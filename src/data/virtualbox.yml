@@ -1,0 +1,33 @@
+Type: desktop-application
+ID: virtualbox.desktop
+Package: virtualbox
+Name:
+  C: VirtualBox
+Summary:
+  C: Run several virtual systems on a single host computer
+Description:
+  C: >-
+    <p>VirtualBox is a powerful PC virtualization solution allowing you to run a wide range of PC operating systems on your Linux system. This includes Windows, Linux, FreeBSD, DOS, OpenBSD and others.</p>
+ProjectLicense: GPL-3.0-only
+Categories:
+- Emulator
+- System
+Url:
+  homepage: https://www.virtualbox.org/
+Launchable:
+  desktop-id:
+  - virtualbox.desktop
+Icon:
+  cached:
+  - name: virtualbox.png
+    width: 64
+    height: 64
+  - name: virtualbox.png
+    width: 128
+    height: 128
+Provides:
+  mediatypes:
+  - application/x-virtualbox-vbox
+  - application/x-virtualbox-vbox-extpack
+  - application/x-virtualbox-ovf
+  - application/x-virtualbox-ova

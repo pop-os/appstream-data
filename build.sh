@@ -3,7 +3,7 @@
 
 FOLD=$(pwd)
 
-DIST="artful"
+DIST="resolute"
 SECT="main"
 EXTR="extra"
 ARCH="amd64"
