@@ -1,5 +1,5 @@
 Type: desktop-application
-ID: org.mozilla.Thunderbird
+ID: org.mozilla.thunderbird
 Package: thunderbird
 Name:
   C: Thunderbird
@@ -31,6 +31,8 @@ Icon:
 Provides:
   binaries:
    - thunderbird
+  ids:
+   - thunderbird.desktop
 Custom:
   x-appcenter-color-primary: '#eaeff2'
   x-appcenter-color-primary-text: '#333'
